@@ -1,0 +1,2 @@
+Bubli – telepítés
+A ZIP tartalmát csomagold ki, majd az összes fájlt töltsd fel egy GitHub Pages webhely gyökérmappájába. A Pages beállításban válaszd a main ágat és a root mappát. A létrejövő HTTPS linket küldd el Rékának. Safari > Megosztás > Főképernyőhöz adás. Az offline működéshez először online nyisd meg. Az eredmények helyben tárolódnak, nem szinkronizálódnak.
